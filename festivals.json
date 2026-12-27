@@ -1,0 +1,38 @@
+{
+  "revision": 1,
+  "festivals": [
+    {
+      "id": "pongal", "name": "Pongal", "from": "01-10", "to": "01-18",
+      "base": "street",
+      "sky": {"top": "1a1440", "mid": "6a2a55", "horizon": "f08a34", "stars": 0.5},
+      "bulbs": ["ffd36b", "ff9a3c", "7dff9a", "fff1c4"],
+      "decor": ["sun", "garland", "sugarcane", "kolam", "pot"], "diyas": false,
+      "greeting": {"id": "pongal", "label": "Pongal", "title": "Happy Pongal", "shout": "Pongalo Pongal!",
+                   "colors": ["ffd36b", "7dff9a", "ff9a3c"], "track": "pongal"}
+    },
+    {
+      "id": "newyear", "name": "New Year", "from": "12-29", "to": "01-02",
+      "base": "terrace",
+      "sky": {"top": "030a24", "mid": "0f2a5c", "horizon": "3a5fa8", "stars": 1.6},
+      "bulbs": ["6be1ff", "ffffff", "b77bff", "ffd36b"],
+      "decor": [], "temple": false, "diyas": false,
+      "greeting": {"id": "newyear", "label": "New Year", "title": "Happy New Year", "colors": ["6be1ff", "b77bff", "ffffff"]}
+    },
+    {
+      "id": "christmas", "name": "Christmas", "from": "12-20", "to": "12-26",
+      "base": "terrace",
+      "sky": {"top": "04101c", "mid": "0c2a3a", "horizon": "2f5a5a", "stars": 1.3},
+      "bulbs": ["ff3d4f", "3cff7a", "ffffff", "ffd36b"],
+      "decor": ["snow"], "temple": false, "diyas": false,
+      "greeting": {"id": "christmas", "label": "Christmas", "title": "Merry Christmas", "colors": ["ff3d4f", "3cff7a", "ffffff"]}
+    },
+    {
+      "id": "ramzan", "name": "Ramzan",
+      "base": "terrace",
+      "sky": {"top": "03141a", "mid": "0a3a3a", "horizon": "2a6a55", "stars": 1.8},
+      "bulbs": ["7dff9a", "ffd36b", "ffffff", "7dff9a"],
+      "decor": ["crescent"], "temple": false, "diyas": false,
+      "greeting": {"id": "ramzan", "label": "Ramzan", "title": "Ramzan Mubarak", "colors": ["7dff9a", "ffd36b", "ffffff"]}
+    }
+  ]
+}
